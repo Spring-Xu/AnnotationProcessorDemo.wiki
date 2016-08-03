@@ -18,14 +18,14 @@ ButterKnife是来自Android届大牛JakeWharton的项目，这里我就不再赘
 
 注意点：
 >* app的Module里边Gradle配置apt plugin
-	```Java
+    ```Java
 	apply plugin: 'com.neenbedankt.android-apt'
 	dependencies {
     compile project(':annotations')
     compile project(':annotationbind')
     apt project(':compiler')
 	}
-	```
+    ```
 >* project的build.gradle配置classpath中添加apt
 	```Java
 	dependencies {
