@@ -18,16 +18,16 @@ ButterKnife是来自Android届大牛JakeWharton的项目，这里我就不再赘
 
 注意点：
 >* app的Module里边Gradle配置apt plugin
-    ```Java
+	```gradle
 	apply plugin: 'com.neenbedankt.android-apt'
 	dependencies {
     compile project(':annotations')
     compile project(':annotationbind')
     apt project(':compiler')
 	}
-    ```
+	```
 >* project的build.gradle配置classpath中添加apt
-	```Java
+	```gradle
 	dependencies {
         classpath 'com.android.tools.build:gradle:2.1.2'
         classpath 'com.neenbedankt.gradle.plugins:android-apt:1.8'
@@ -37,7 +37,7 @@ ButterKnife是来自Android届大牛JakeWharton的项目，这里我就不再赘
 	```	
 	
 >* Complie这个module需要配置
-	```Java
+	```gradle
 	apply plugin: 'java'
 	apply plugin: 'checkstyle'
 	dependencies {
@@ -264,7 +264,3 @@ enum Kind {
         OTHER,
     }
 ```
-
-
-
-
