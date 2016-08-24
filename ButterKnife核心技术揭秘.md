@@ -1,6 +1,6 @@
 # ButterKnife核心技术揭秘
 
-ButterKnife是来自Android届大牛JakeWharton的项目，这里我就不再赘述了，想必大家都有了解过，这里我主要给大家介绍这个项目的核心技术点，以及基于这个技术点，我给大家展示一下类似于ButterKnife的Demo。废话不多说(项目地址)[git@github.com:Spring-Xu/AnnotationProcessorDemo.git]：
+ButterKnife是来自Android届大牛JakeWharton的项目，这里我就不再赘述了，想必大家都有了解过，这里我主要给大家介绍这个项目的核心技术点，以及基于这个技术点，我给大家展示一下类似于ButterKnife的Demo。废话不多说[项目地址](https://github.com/Spring-Xu/AnnotationProcessorDemo.git) 。
 
 ## 项目原理：
 是一个基于注解的项目，但是他与普通的注解方式不一样，普通注解：代码执行的过程中解析相关注解，按照注解的意义做相应的处理；该项目的方式是采用了：annotation.processing.Processor技术，在编译阶段apt介入，将注解部分生成相应代码，执行的时候是执行相关代码，不需要再进行注解解析。
